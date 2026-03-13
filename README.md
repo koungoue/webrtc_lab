@@ -1,0 +1,3 @@
+ Ce projet vise à construire un service de streaming permettant de transmettre le flux vidéo d'une caméra web entre deux ordinateurs.
+ Pour son éxécution nous allons ouvrir deux terminaux. Dans un premier temps nous allons lancer le serveur avec la commande "python serveur.py",lorsque le terminal afffiche "serveur en attente du client" lancer le client dans le deuxieme terminal.
+ Puisque j'éxécute le projet sur un ordinateur j'ai utiliser le localhost donc l'adresse 127.0.0.1
